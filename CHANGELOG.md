@@ -1,3 +1,10 @@
+# [1.10.0](https://github.com/radomir-dev/pr-scene/compare/v1.9.1...v1.10.0) (2026-12-04)
+
+
+### Features
+
+* **demo:** link demo bar to the npm package ([00babaf](https://github.com/radomir-dev/pr-scene/commit/00babafeb89eba80fba9ed34f10e52c5cab68436))
+
 ## [1.9.1](https://github.com/radomir-dev/pr-scene/compare/v1.9.0...v1.9.1) (2026-12-04)
 
 
