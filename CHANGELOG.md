@@ -1,3 +1,10 @@
+## [1.9.1](https://github.com/radomir-dev/pr-scene/compare/v1.9.0...v1.9.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* **demo:** keep scrollbar gutter stable ([4bd8f83](https://github.com/radomir-dev/pr-scene/commit/4bd8f83508e9232ea9a8715fababccd202f12d6a))
+
 # [1.9.0](https://github.com/radomir-dev/pr-scene/compare/v1.8.0...v1.9.0) (2026-12-04)
 
 
