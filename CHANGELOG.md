@@ -1,3 +1,10 @@
+# [1.11.0](https://github.com/radomir-dev/pr-scene/compare/v1.10.0...v1.11.0) (2026-12-04)
+
+
+### Features
+
+* **demo:** copy install command from an icon button ([775be31](https://github.com/radomir-dev/pr-scene/commit/775be31f81c388ef3705cc5b115e61cdede0ae50))
+
 # [1.10.0](https://github.com/radomir-dev/pr-scene/compare/v1.9.1...v1.10.0) (2026-12-04)
 
 
