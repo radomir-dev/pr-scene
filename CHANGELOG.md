@@ -1,3 +1,15 @@
+# [1.9.0](https://github.com/radomir-dev/pr-scene/compare/v1.8.0...v1.9.0) (2026-12-04)
+
+
+### Bug Fixes
+
+* **demo:** scope theme selector to the demo card ([bd7d96d](https://github.com/radomir-dev/pr-scene/commit/bd7d96d00b85e983bd47ff77d1dd617b3786042f))
+
+
+### Features
+
+* **demo:** fill left hero column, drop scanlines and trim checks ([ec6b00d](https://github.com/radomir-dev/pr-scene/commit/ec6b00d79725692dacbd84ea432a9a7dc1733f00))
+
 # [1.8.0](https://github.com/radomir-dev/pr-scene/compare/v1.7.0...v1.8.0) (2026-11-26)
 
 
