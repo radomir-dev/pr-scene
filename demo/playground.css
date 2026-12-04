@@ -3,7 +3,21 @@
   border: 0;
   border-bottom: 1px solid var(--line, #d0d7de);
   border-radius: 0;
-  background: var(--surface-alt, #f6f8fa);
+  background: var(--soft, #f6f8fa);
+}
+
+.scene-card[data-theme="light"] .playground-controls {
+  --ps-bg: #ffffff;
+  --ps-fg: #1f2328;
+  --ps-fg-muted: #59636e;
+  --ps-border: #d0d7de;
+}
+
+.scene-card[data-theme="dark"] .playground-controls {
+  --ps-bg: #0d1117;
+  --ps-fg: #f0f6fc;
+  --ps-fg-muted: #9198a1;
+  --ps-border: #3d444d;
 }
 
 .playground-controls {

@@ -36,7 +36,8 @@ export function renderControls(state: PlaygroundState, hints: string[]): string 
 }
 
 export function applyState(state: PlaygroundState): void {
-  document.documentElement.dataset.theme = state.theme;
+  const card = document.querySelector<HTMLElement>(".scene-card");
+  if (card) card.dataset.theme = state.theme;
   document.body.classList.toggle("playground-headless", !state.controls);
   history.replaceState(null, "", `${location.pathname}${toSearch(state)}`);
 }

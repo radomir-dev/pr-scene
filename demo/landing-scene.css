@@ -8,6 +8,30 @@
   animation: rise-in 750ms 120ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
 }
 
+.scene-card[data-theme="light"] {
+  color-scheme: light;
+  --surface: #fffefa;
+  --soft: #ebe9e1;
+  --ink: #202823;
+  --muted: #727970;
+  --line: #dcded4;
+  --accent: #e46243;
+  --green: #31835c;
+  --shadow: 0 28px 70px rgb(39 48 42 / 13%), 0 5px 16px rgb(39 48 42 / 7%);
+}
+
+.scene-card[data-theme="dark"] {
+  color-scheme: dark;
+  --surface: #1b211d;
+  --soft: #242c27;
+  --ink: #f1f0e8;
+  --muted: #a1aa9f;
+  --line: #303a33;
+  --accent: #ff8b68;
+  --green: #78c79b;
+  --shadow: 0 28px 70px rgb(0 0 0 / 36%);
+}
+
 .scene-window,
 .scene-heading {
   display: flex;

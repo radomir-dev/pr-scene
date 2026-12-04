@@ -10,3 +10,13 @@ for (const scenario of SCENARIOS) {
     await expect(page.getByRole("status")).toHaveCount(0);
   });
 }
+
+test("theme chooser only updates the demo card", async ({ page }) => {
+  await page.goto("./?scenario=actions-running&theme=light");
+  const pageBg = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
+  await page.locator("select[data-theme]").selectOption("dark");
+  await expect(page.locator(".scene-card")).toHaveAttribute("data-theme", "dark");
+  await expect(page.locator(".ps-root")).toHaveAttribute("data-theme", "dark");
+  expect(await page.evaluate(() => document.documentElement.dataset.theme)).toBeUndefined();
+  expect(await page.evaluate(() => getComputedStyle(document.body).backgroundColor)).toBe(pageBg);
+});
