@@ -1,0 +1,1 @@
+import{at as e,ot as t}from"./DocsRenderer-JROSPFPF-CK7hzlFZ.js";t();export{e as createCopyToClipboardFunction};
