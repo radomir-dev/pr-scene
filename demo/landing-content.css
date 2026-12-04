@@ -70,6 +70,13 @@
   font-size: 20px;
 }
 
+.install-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
 .install-card code {
   color: #f5f3ec;
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -78,6 +85,45 @@
 
 .install-card code span {
   color: #87c99e;
+}
+
+.install-copy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 1px solid rgba(245, 243, 236, 0.25);
+  border-radius: 5px;
+  background: transparent;
+  color: #aab5aa;
+  cursor: pointer;
+  transition:
+    color 160ms ease,
+    border-color 160ms ease,
+    background 160ms ease;
+}
+
+.install-copy:hover {
+  color: #f5f3ec;
+  border-color: rgba(245, 243, 236, 0.55);
+  background: rgba(245, 243, 236, 0.06);
+}
+
+.install-copy .copy-icon-done,
+.install-copy.copied .copy-icon {
+  display: none;
+}
+
+.install-copy.copied {
+  color: #87c99e;
+  border-color: #87c99e;
+}
+
+.install-copy.copied .copy-icon-done {
+  display: block;
 }
 
 @keyframes rise-in {

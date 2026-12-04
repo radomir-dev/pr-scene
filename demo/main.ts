@@ -26,6 +26,25 @@ document.body.insertAdjacentHTML("beforeend", chrome.footer);
 
 const root = document.querySelector<HTMLElement>("#scene");
 if (root) root.innerHTML = renderLandingPage();
+wireInstallCopy();
+
+function wireInstallCopy(): void {
+  const button = document.querySelector<HTMLButtonElement>(".install-copy");
+  if (!button) return;
+  button.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText("npm i pr-scene");
+      button.classList.add("copied");
+      button.setAttribute("aria-label", "Install command copied");
+      setTimeout(() => {
+        button.classList.remove("copied");
+        button.setAttribute("aria-label", "Copy install command");
+      }, 1600);
+    } catch {
+      // clipboard API blocked
+    }
+  });
+}
 
 const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
 const parsed = parseState(new URLSearchParams(location.search), prefersDark);
