@@ -1,36 +1,45 @@
-.features {
-  padding: 0 0 78px;
+.code-card {
+  margin-top: 14px;
+  padding: 18px 22px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
 }
 
-.section-heading {
-  max-width: 620px;
-  margin: 0 0 28px;
+.code-card pre {
+  margin: 12px 0 0;
+  overflow-x: auto;
+  color: var(--ink);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  line-height: 1.55;
 }
 
-.section-heading .eyebrow {
-  margin-bottom: 13px;
+.tok-fn {
+  color: var(--accent);
 }
 
-.section-heading h2 {
-  font-size: clamp(32px, 4vw, 45px);
-  line-height: 1.08;
+.tok-str,
+.tok-num,
+.tok-kw {
+  color: var(--green);
 }
 
-.feature-grid {
+.hero-features {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 13px;
+  gap: 10px;
+  margin-top: 14px;
 }
 
 .feature {
-  min-height: 148px;
-  padding: 21px 22px;
+  padding: 16px 20px;
   border: 1px solid var(--line);
+  border-radius: 5px;
   background: color-mix(in srgb, var(--surface) 78%, transparent);
 }
 
 .feature h3 {
-  margin: 21px 0 7px;
+  margin: 10px 0 5px;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 19px;
   font-weight: 400;
@@ -38,7 +47,6 @@
 }
 
 .feature p {
-  max-width: 290px;
   margin: 0;
   color: var(--muted);
   font-size: 12px;

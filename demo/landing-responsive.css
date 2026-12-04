@@ -13,18 +13,12 @@
     font-size: clamp(52px, 12vw, 72px);
   }
 
-  .feature-grid {
-    grid-template-columns: 1fr;
+  .hero-features {
     gap: 9px;
   }
 
   .feature {
-    min-height: 0;
-    padding: 18px 19px;
-  }
-
-  .feature h3 {
-    margin-top: 14px;
+    padding: 16px 18px;
   }
 }
 
